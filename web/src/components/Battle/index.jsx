@@ -4,20 +4,20 @@ import './index.scss';
 
 export default function Battle() {
     const participants = [
-        { name: 'Julian K.', points: 14 },
+        { name: 'Olivier M.', points: 42 },
+        { name: 'Julian K.', points: 38 },
+        { name: 'Charlotte K.', points: 34 },
+        { name: 'Jaari vd K.', points: 30 },
+        { name: 'Paris T.', points: 23 },
+        { name: 'Carsten vd V.', points: 20 },
+        { name: 'Guuske K.', points: 20 },
+        { name: 'Paul S.', points: 20 },
         { name: 'Vic V.', points: 12 },
-        { name: 'Jaari vd K.', points: 10 },
         { name: 'Julien L.', points: 10 },
         { name: 'Iker J.', points: 9 },
-        { name: 'Amir D.', points: 8 },
+        { name: 'Amir D', points: 8 },
+        { name: 'Stijn v D.', points: 8 },
         { name: 'Dylan S.', points: 7 },
-        { name: '-', points: 0 },
-        { name: '-', points: 0 },
-        { name: '-', points: 0 },
-        { name: '-', points: 0 },
-        { name: '-', points: 0 },
-        { name: '-', points: 0 },
-        { name: '-', points: 0 },
     ];
 
     return (
